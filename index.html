@@ -348,7 +348,7 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
       <div><div class="gh-lbl">Personal Access Token <span style="font-weight:400;color:var(--gm)">(Contents: write — stored in browser only)</span></div>
         <input class="gh-inp" type="password" id="ghToken" placeholder="ghp_xxxxxxxxxxxx">
       </div>
-      <div id="ghSettingsStatus" class="gh-status ok">Settings saved!</div>
+      <div id="ghSettingsStatus" class="gh-status"></div>
       <p class="gh-note">Token is stored in <code>localStorage</code> only — never committed to the repository.</p>
     </div>
     <div class="gh-modal-foot">
@@ -385,7 +385,7 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
         <div class="gh-lbl" style="margin-bottom:4px">Step 2 &nbsp;—&nbsp; Publish to GitHub <span style="font-weight:400;color:var(--gm)">(optional)</span></div>
         <p style="font-size:11.5px;color:var(--gd);line-height:1.5">The dashboard will be committed to GitHub with the <strong>new data embedded</strong>, so all visitors see the updated version after page reload.</p>
       </div>
-      <div id="commitUrlWrap" style="display:none"><a id="commitUrl" href="#" target="_blank" style="font-size:11.5px;color:var(--b7)"></a></div>
+      <div id="commitUrlWrap" style="display: none;"><a id="commitUrl" href="https://github.com/cathyz0916/APAC-GA-TRACKER/commit/08425eb676cf5a21c93d0e9dabdd30b23650e9b9" target="_blank" style="font-size:11.5px;color:var(--b7)">View commit on GitHub ↗</a></div>
 
     </div>
     <div class="gh-modal-foot">
@@ -1046,7 +1046,7 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
   <div class="cc" style="margin-bottom:18px" id="allAccountsCard">
     <div class="cc-title">Account List</div>
     <div class="cc-sub">All accounts in current scope &nbsp;·&nbsp; ★ = mark as priority &nbsp;·&nbsp; Click <strong>See Playbook</strong> to open in GA Tracker</div>
-    <div id="allAccountsTable"><div><button id="saveCommentsBtn" onclick="saveCommentsPublic()" title="Save notes to GitHub" style="background:#0070F2;color:#fff;border:none;border-radius:6px;padding:4px 12px;font-size:11px;font-weight:600;cursor:pointer;margin-right:4px">💬 Save Notes (3)</button><div style="display:flex;justify-content:space-between;align-items:center;padding:4px 8px 6px;border-bottom:1px solid var(--gl)">
+    <div id="allAccountsTable"><div><button id="saveCommentsBtn" onclick="saveCommentsPublic()" title="Save notes to GitHub" style="background:#0070F2;color:#fff;border:none;border-radius:6px;padding:4px 12px;font-size:11px;font-weight:600;cursor:pointer;margin-right:4px">💬 Save Notes (4)</button><div style="display:flex;justify-content:space-between;align-items:center;padding:4px 8px 6px;border-bottom:1px solid var(--gl)">
     <span style="font-size:11px;color:var(--gm)">25 accounts shown</span>
     <button onclick="exportTableToExcel(getFiltered())" title="Export visible rows to Excel" style="background:#0070F2;color:#fff;border:none;border-radius:6px;padding:4px 12px;font-size:11px;font-weight:600;cursor:pointer">
       ↓ Export Excel</button>
@@ -1134,7 +1134,7 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
       <td style="width:48px">CW 44</td>
       <td style="width:60px"><span class="sd sd-d"></span>Paused / Blocked</td>
       <td style="width:36px;text-align:center" onclick="event.stopPropagation()">
-        <button data-cmt-id="0001234020" onclick="openCommentEdit('0001234020',this)" style="background:none;border:none;cursor:pointer;font-size:13px;padding:2px;color:#bbb" title="Add note">···</button>
+        <button data-cmt-id="0001234020" onclick="openCommentEdit('0001234020',this)" style="background:none;border:none;cursor:pointer;font-size:13px;padding:2px;color:#1B90FF" title="Note: save bef upload">💬</button>
       </td>
       <td style="width:88px" onclick="event.stopPropagation()">
         <a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001234020" target="_blank">See Playbook ↗</a>
@@ -2405,7 +2405,7 @@ let MARKED_ACCOUNTS=new Set(/*MARKS_START*/["0003390002","0001206658","000021274
 // ── ACCOUNT COMMENTS ──────────────────────────────────────────────────
 // Stored as {crmId: "text"}, embedded in HTML + localStorage backup.
 // Survive Excel uploads because doCommitToGitHub preserves this section.
-let ACCOUNT_COMMENTS=/*COMMENTS_START*/{"0003390002":"testing 1","0001206658":"test 2","0000212749":"test bef update"}/*COMMENTS_END*/;
+let ACCOUNT_COMMENTS=/*COMMENTS_START*/{"0003390002":"testing 1","0001206658":"test 2","0000212749":"test bef update","0001234020":"save bef upload"}/*COMMENTS_END*/;
 (()=>{try{const lc=JSON.parse(localStorage.getItem('ga_comments')||'{}');Object.assign(ACCOUNT_COMMENTS,lc);}catch(e){}})();
 
 function getComment(crmId){return ACCOUNT_COMMENTS[crmId]||'';}
