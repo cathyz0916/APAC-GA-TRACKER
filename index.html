@@ -1,6 +1,6 @@
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>APAC GA Movement Tracker — 2026-12-07 03:34 UTC</title>
+<title>APAC GA Movement Tracker — 2026-12-07 03:40 UTC</title>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
@@ -385,7 +385,7 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
         <div class="gh-lbl" style="margin-bottom:4px">Step 2 &nbsp;—&nbsp; Publish to GitHub <span style="font-weight:400;color:var(--gm)">(optional)</span></div>
         <p style="font-size:11.5px;color:var(--gd);line-height:1.5">The dashboard will be committed to GitHub with the <strong>new data embedded</strong>, so all visitors see the updated version after page reload.</p>
       </div>
-      <div id="commitUrlWrap" style=""><a id="commitUrl" href="https://github.com/cathyz0916/APAC-GA-TRACKER/commit/4af61af43fbe83d0ac74ae591af54db778e4bf64" target="_blank" style="font-size:11.5px;color:var(--b7)">View commit on GitHub ↗</a></div>
+      <div id="commitUrlWrap" style="display: none;"><a id="commitUrl" href="https://github.com/cathyz0916/APAC-GA-TRACKER/commit/4af61af43fbe83d0ac74ae591af54db778e4bf64" target="_blank" style="font-size:11.5px;color:var(--b7)">View commit on GitHub ↗</a></div>
 
     </div>
     <div class="gh-modal-foot">
@@ -407,7 +407,7 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
     <a href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker" target="_blank" style="background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:11px;padding:5px 13px;border-radius:14px;text-decoration:none;white-space:nowrap;transition:background .15s" onmouseover="this.style.background='rgba(255,255,255,.28)'" onmouseout="this.style.background='rgba(255,255,255,.18)'">
       Global GA Tracker ↗
     </a>
-    <div class="hdr-badge" id="hdrBadge">ALL · 25 customers</div>
+    <div class="hdr-badge" id="hdrBadge">ALL · 26 customers</div>
     <button class="gh-btn admin-active" id="adminBtn" onclick="openAdminModal()">✓ Admin</button>
     <button class="gh-btn" id="saveMarksBtn" onclick="openCommitModal()" style="" title="Save priority marks to GitHub">★ Save Marks</button>
     <button class="gh-btn" id="ghSettingsBtn" onclick="openGHSettingsModal()" style="" title="GitHub Settings">⚙️ GitHub</button>
@@ -428,7 +428,7 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
       <select class="fsel" id="cwSel" onchange="onCWChange()"><option value="ALL" selected="">All CWs</option><option value="CW 44">CW 44</option><option value="CW 45">CW 45</option><option value="CW 46">CW 46</option><option value="CW 47">CW 47</option><option value="CW 49">CW 49</option><option value="CW 50">CW 50</option><option value="CW 51">CW 51</option><option value="NA">N/A only</option></select>
     </div>
     <div class="fsep"></div>
-    <div class="fg"><span class="fl">Specific CW</span><div class="chips" id="filterCWChips"><span class="chip active" onclick="toggleFilterCW('All')">All</span><span class="chip" onclick="toggleFilterCW('CW 44')">CW 44</span><span class="chip" onclick="toggleFilterCW('CW 45')">CW 45</span><span class="chip" onclick="toggleFilterCW('CW 46')">CW 46</span><span class="chip" onclick="toggleFilterCW('CW 47')">CW 47</span></div></div>
+    <div class="fg"><span class="fl">Specific CW</span><div class="chips" id="filterCWChips"><span class="chip active" onclick="toggleFilterCW('All')">All</span><span class="chip" onclick="toggleFilterCW('CW 44')">CW 44</span><span class="chip" onclick="toggleFilterCW('CW 45')">CW 45</span><span class="chip" onclick="toggleFilterCW('CW 46')">CW 46</span><span class="chip" onclick="toggleFilterCW('CW 47')">CW 47</span><span class="chip" onclick="toggleFilterCW('CW 49')">CW 49</span><span class="chip" onclick="toggleFilterCW('CW 50')">CW 50</span><span class="chip" onclick="toggleFilterCW('CW 51')">CW 51</span></div></div>
     <div class="fsep"></div>
     <div class="fg"><span class="fl">Role</span>
       <div class="role-dd">
@@ -462,8 +462,8 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
     <div class="chips" id="phaseChips"><span class="chip active" onclick="togglePhase('')">All</span><span class="chip ph-chip p1" onclick="togglePhase('P1')" title="CW Qualified &amp; Positioned">P1 · Qualified</span><span class="chip ph-chip p2" onclick="togglePhase('P2')" title="Prepare &amp; Prerequisites">P2 · Prerequisites</span><span class="chip ph-chip p3" onclick="togglePhase('P3')" title="Plan &amp; Activate">P3 · Plan &amp; Activate</span><span class="chip ph-chip p4" onclick="togglePhase('P4')" title="Optimize &amp; Scale">P4 · Scale</span><span class="chip ph-chip p5" onclick="togglePhase('P5')" title="Productization &amp; Consumption">P5 · Productization</span><span class="chip ph-chip p6" onclick="togglePhase('P6')" title="Reference &amp; Advocacy">P6 · References</span></div>
     <div class="fsep"></div>
     <span class="fl" style="flex-shrink:0">Priority</span>
-    <span class="chip mark-chip active" id="markedChip" onclick="toggleMarkedFilter()" title="Show only marked priority accounts">★ Marked (27)</span>
-    <button id="publicSaveMarksBtn" onclick="saveMarksPublic()" title="Push your priority marks to GitHub so all users see them on next reload. No admin login needed — you will be prompted for a GitHub token once per session." style="margin-left:8px;padding:3px 10px;font-size:10.5px;font-weight:600;background:#0070F2;color:#fff;border:none;border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;gap:4px">☁ Sync Marks (27)</button>
+    <span class="chip mark-chip active" id="markedChip" onclick="toggleMarkedFilter()" title="Show only marked priority accounts">★ Marked (28)</span>
+    <button id="publicSaveMarksBtn" onclick="saveMarksPublic()" title="Push your priority marks to GitHub so all users see them on next reload. No admin login needed — you will be prompted for a GitHub token once per session." style="margin-left:8px;padding:3px 10px;font-size:10.5px;font-weight:600;background:#0070F2;color:#fff;border:none;border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;gap:4px">☁ Sync Marks (28)</button>
     <span style="font-size:9.5px;color:var(--gm);margin-left:6px">Marks saved here replicate to all users &amp; survive Excel uploads</span>
   </div>
   <div class="fb-row" style="border-top:1px solid var(--gl);padding-top:8px">
@@ -505,17 +505,17 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
 <div class="content">
 
   <div class="kpi-row">
-    <div class="kpi navy"><div class="kpi-lbl">In Scope</div><div class="kpi-val" id="kTot">25</div><div class="kpi-desc" id="kTotS">of 228 total (11%)</div></div>
-    <div class="kpi green"><div class="kpi-lbl">Active</div><div class="kpi-val" id="kAct">5</div><div class="kpi-desc" id="kActS">20% of scope</div></div>
+    <div class="kpi navy"><div class="kpi-lbl">In Scope</div><div class="kpi-val" id="kTot">26</div><div class="kpi-desc" id="kTotS">of 228 total (11%)</div></div>
+    <div class="kpi green"><div class="kpi-lbl">Active</div><div class="kpi-val" id="kAct">5</div><div class="kpi-desc" id="kActS">19% of scope</div></div>
     <div class="kpi red"><div class="kpi-lbl">Dropped Out</div><div class="kpi-val" id="kDrp">0</div><div class="kpi-desc" id="kDrpS">0% attrition</div></div>
-    <div class="kpi orange"><div class="kpi-lbl">P2+ Progressed</div><div class="kpi-val" id="kP2p">20</div><div class="kpi-desc" id="kP2pS">80% past P1</div></div>
-    <div class="kpi"><div class="kpi-lbl">Top 100</div><div class="kpi-val" id="kT1">13</div><div class="kpi-desc" id="kT1S">52% of scope</div></div>
+    <div class="kpi orange"><div class="kpi-lbl">P2+ Progressed</div><div class="kpi-val" id="kP2p">20</div><div class="kpi-desc" id="kP2pS">77% past P1</div></div>
+    <div class="kpi"><div class="kpi-lbl">Top 100</div><div class="kpi-val" id="kT1">13</div><div class="kpi-desc" id="kT1S">50% of scope</div></div>
   </div>
 
   <div class="sec"><h2>Activation Funnel</h2></div>
   <div class="funnel-card">
     <div class="funnel-wrap" id="funnelWrap"><div class="f-stage" onclick="toggleSelPhase('P1')" ondblclick="openDrill('phase','P1')">
-      <div class="f-box fc1"><span class="f-num">25</span><span class="f-pct">—</span><div class="f-sel-ring"></div></div>
+      <div class="f-box fc1"><span class="f-num">26</span><span class="f-pct">—</span><div class="f-sel-ring"></div></div>
       <div class="f-lbl">P1 · CW Qualified<br>&amp; Positioned</div></div><div class="f-stage" onclick="toggleSelPhase('P2')" ondblclick="openDrill('phase','P2')">
       <div class="f-box fc2"><span class="f-num">14</span><span class="f-pct">—</span><div class="f-sel-ring"></div></div>
       <div class="f-lbl">P2 · Prepare<br>Prerequisites</div></div><div class="f-stage" onclick="toggleSelPhase('P3')" ondblclick="openDrill('phase','P3')">
@@ -617,7 +617,7 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
         <div id="roleVis" style="max-height:380px;overflow-y:auto;padding-right:4px"><div class="rv-hdr"><span class="rv-h-nm">Category / Role</span><span class="rv-h-bar"></span><span class="rv-h-n" title="Accumulated view: total customers + P2/P3/P4+ stage sub-counts"># <span style="font-weight:400;color:var(--gm)">(Accumulated view)</span></span><span class="rv-h-p">%</span></div><div class="rv-row rv-cat" onclick="onRoleClick('cat','EA')">
       <span class="rv-tog" onclick="event.stopPropagation();toggleRoleCat('EA')">▶</span>
       <span class="rv-nm">EA-Led</span><div class="rv-bw"><div class="rv-bi" style="width:100%;background:#E87E04"></div></div>
-      <span class="rv-n" title="Accumulated view: 42 = total (23) + sub-stage counts">42 <span style="font-size:8.5px;font-weight:400;color:var(--gm)">acc.</span></span>
+      <span class="rv-n" title="Accumulated view: 43 = total (24) + sub-stage counts">43 <span style="font-size:8.5px;font-weight:400;color:var(--gm)">acc.</span></span>
       <span class="rv-p">92%</span></div><div class="rv-sep"></div><div class="rv-row rv-cat" onclick="onRoleClick('cat','CSM')">
       <span class="rv-tog" onclick="event.stopPropagation();toggleRoleCat('CSM')">▶</span>
       <span class="rv-nm">CSM-Led</span><div class="rv-bw"><div class="rv-bi" style="width:0%;background:#0DAD5B"></div></div>
@@ -647,8 +647,8 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
     </div>
     <div class="ea-row">
       <div class="ea-ph"><span class="pt pt-P1">P1</span> <span style="color:var(--gd);font-size:10px">CW Qualified &amp; Positioned</span></div>
-      <div class="ea-bars" style="border-radius:8px;overflow:hidden;height:16px;display:flex"><div style="width:92%;background:#E87E04;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:9px;color:#fff;font-weight:600;transition:width .3s;cursor:pointer" title="Click: EA-Led in P1 · 23 accounts" onclick="if(23&gt;0)openDrill('rph','EA|P1|curr')">92%</div><div style="width:0%;background:#0DAD5B;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:9px;color:#fff;font-weight:600;transition:width .3s;cursor:default" title="Click: CSM-Led in P1 · 0 accounts" onclick="if(0&gt;0)openDrill('rph','CSM|P1|curr')"></div><div style="width:4%;background:#9B59B6;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:9px;color:#fff;font-weight:600;transition:width .3s;cursor:pointer" title="Click: PM/TQM in P1 · 1 accounts" onclick="if(1&gt;0)openDrill('rph','PM|P1|curr')"></div><div style="width:0%;background:#95A5A6;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:9px;color:#fff;font-weight:600;transition:width .3s;cursor:default" title="Click: Others in P1 · 0 accounts" onclick="if(0&gt;0)openDrill('rph','OTH|P1|curr')"></div></div>
-      <div class="ea-stats"><span style="color:#E87E04;font-size:9.5px;font-weight:600">23</span> / <span style="color:#9B59B6;font-size:9.5px;font-weight:600">1</span> <span style="color:var(--gm);font-size:9px">/ 25</span></div>
+      <div class="ea-bars" style="border-radius:8px;overflow:hidden;height:16px;display:flex"><div style="width:92%;background:#E87E04;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:9px;color:#fff;font-weight:600;transition:width .3s;cursor:pointer" title="Click: EA-Led in P1 · 24 accounts" onclick="if(24&gt;0)openDrill('rph','EA|P1|curr')">92%</div><div style="width:0%;background:#0DAD5B;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:9px;color:#fff;font-weight:600;transition:width .3s;cursor:default" title="Click: CSM-Led in P1 · 0 accounts" onclick="if(0&gt;0)openDrill('rph','CSM|P1|curr')"></div><div style="width:4%;background:#9B59B6;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:9px;color:#fff;font-weight:600;transition:width .3s;cursor:pointer" title="Click: PM/TQM in P1 · 1 accounts" onclick="if(1&gt;0)openDrill('rph','PM|P1|curr')"></div><div style="width:0%;background:#95A5A6;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:9px;color:#fff;font-weight:600;transition:width .3s;cursor:default" title="Click: Others in P1 · 0 accounts" onclick="if(0&gt;0)openDrill('rph','OTH|P1|curr')"></div></div>
+      <div class="ea-stats"><span style="color:#E87E04;font-size:9.5px;font-weight:600">24</span> / <span style="color:#9B59B6;font-size:9.5px;font-weight:600">1</span> <span style="color:var(--gm);font-size:9px">/ 26</span></div>
     </div><div class="ea-row">
       <div class="ea-ph"><span class="pt pt-P2">P2</span> <span style="color:var(--gd);font-size:10px">Prepare &amp; Prerequisites</span></div>
       <div class="ea-bars" style="border-radius:8px;overflow:hidden;height:16px;display:flex"><div style="width:93%;background:#E87E04;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:9px;color:#fff;font-weight:600;transition:width .3s;cursor:pointer" title="Click: EA-Led in P2 · 13 accounts" onclick="if(13&gt;0)openDrill('rph','EA|P2|curr')">93%</div><div style="width:0%;background:#0DAD5B;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:9px;color:#fff;font-weight:600;transition:width .3s;cursor:default" title="Click: CSM-Led in P2 · 0 accounts" onclick="if(0&gt;0)openDrill('rph','CSM|P2|curr')"></div><div style="width:0%;background:#9B59B6;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:9px;color:#fff;font-weight:600;transition:width .3s;cursor:default" title="Click: PM/TQM in P2 · 0 accounts" onclick="if(0&gt;0)openDrill('rph','PM|P2|curr')"></div><div style="width:0%;background:#95A5A6;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:9px;color:#fff;font-weight:600;transition:width .3s;cursor:default" title="Click: Others in P2 · 0 accounts" onclick="if(0&gt;0)openDrill('rph','OTH|P2|curr')"></div></div>
@@ -961,10 +961,10 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
       <td style="background:#fff;border:1px solid var(--gl);padding:5px 8px;cursor:pointer;" onclick="tmCellClick('South East Asia','P1')" ondblclick="event.stopPropagation();tmCellDblClick('South East Asia','P1')">
         <div style="display:flex;flex-direction:column;gap:3px">
           <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap">
-            <span style="font-size:12px;font-weight:700;color:#C9E5FF">4</span>
+            <span style="font-size:12px;font-weight:700;color:#C9E5FF">5</span>
           </div>
           <div style="height:4px;background:var(--gl);border-radius:2px;overflow:hidden">
-            <div style="height:100%;width:40%;background:#C9E5FF;border-radius:2px"></div>
+            <div style="height:100%;width:50%;background:#C9E5FF;border-radius:2px"></div>
           </div>
         </div>
       </td><td style="background:#fff;border:1px solid var(--gl);padding:5px 8px;cursor:pointer;" onclick="tmCellClick('South East Asia','P2')" ondblclick="event.stopPropagation();tmCellDblClick('South East Asia','P2')">
@@ -987,17 +987,17 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
         </div>
       </td><td style="background:#fafafa;border:1px solid #f0f0f0"></td><td style="background:#fafafa;border:1px solid #f0f0f0"></td>
       <td style="padding:5px 8px;text-align:center;border-left:2px solid var(--gl)">
-        <span style="font-size:12px;font-weight:700;color:var(--b10)">8</span> 
+        <span style="font-size:12px;font-weight:700;color:var(--b10)">9</span> 
       </td>
     </tr><tr style="border-top:2px solid var(--b10)">
     <td style="padding:8px 12px;font-weight:700;font-size:12px;border-right:2px solid var(--gl);background:#EBF5FF">Total</td>
     <td style="border:1px solid var(--gl);padding:5px 8px;background:#EBF5FF">
       <div style="display:flex;flex-direction:column;gap:3px">
         <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap">
-          <span style="font-size:12px;font-weight:700;color:#C9E5FF">25</span><span style="font-size:9px;font-weight:700;color:#0DAD5B">(+1)</span>
+          <span style="font-size:12px;font-weight:700;color:#C9E5FF">26</span><span style="font-size:9px;font-weight:700;color:#0DAD5B">(+1)</span>
         </div>
         <div style="height:4px;background:var(--gl);border-radius:2px;overflow:hidden">
-          <div style="height:100%;width:250%;background:#C9E5FF;border-radius:2px"></div>
+          <div style="height:100%;width:260%;background:#C9E5FF;border-radius:2px"></div>
         </div>
       </div></td><td style="border:1px solid var(--gl);padding:5px 8px;background:#EBF5FF">
       <div style="display:flex;flex-direction:column;gap:3px">
@@ -1033,7 +1033,7 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
         </div>
       </div></td>
     <td style="padding:5px 8px;text-align:center;border-left:2px solid var(--gl);background:#EBF5FF">
-      <span style="font-size:12px;font-weight:700;color:var(--b10)">45</span> <span style="font-size:9px;color:#0DAD5B">(+2)</span>
+      <span style="font-size:12px;font-weight:700;color:var(--b10)">46</span> <span style="font-size:9px;color:#0DAD5B">(+2)</span>
     </td>
   </tr></tbody>
     </table>
@@ -1046,8 +1046,8 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
   <div class="cc" style="margin-bottom:18px" id="allAccountsCard">
     <div class="cc-title">Account List</div>
     <div class="cc-sub">All accounts in current scope &nbsp;·&nbsp; ★ = mark as priority &nbsp;·&nbsp; Click <strong>See Playbook</strong> to open in GA Tracker</div>
-    <div id="allAccountsTable"><div><button id="saveCommentsBtn" onclick="saveCommentsPublic()" title="Save notes to GitHub" style="background:#0070F2;color:#fff;border:none;border-radius:6px;padding:4px 12px;font-size:11px;font-weight:600;cursor:pointer;margin-right:4px">💬 Save Notes (2)</button><div style="display:flex;justify-content:space-between;align-items:center;padding:4px 8px 6px;border-bottom:1px solid var(--gl)">
-    <span style="font-size:11px;color:var(--gm)">25 accounts shown</span>
+    <div id="allAccountsTable"><div><button id="saveCommentsBtn" onclick="saveCommentsPublic()" title="Save notes to GitHub" style="background:#0070F2;color:#fff;border:none;border-radius:6px;padding:4px 12px;font-size:11px;font-weight:600;cursor:pointer;margin-right:4px">💬 Save Notes (3)</button><div style="display:flex;justify-content:space-between;align-items:center;padding:4px 8px 6px;border-bottom:1px solid var(--gl)">
+    <span style="font-size:11px;color:var(--gm)">26 accounts shown</span>
     <button onclick="exportTableToExcel(getFiltered())" title="Export visible rows to Excel" style="background:#0070F2;color:#fff;border:none;border-radius:6px;padding:4px 12px;font-size:11px;font-weight:600;cursor:pointer">
       ↓ Export Excel</button>
   </div><div class="all-acct-scroll"><table class="all-acct-tbl" style="table-layout:fixed">
@@ -1134,7 +1134,7 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
       <td style="width:48px">CW 44</td>
       <td style="width:60px"><span class="sd sd-d"></span>Paused / Blocked</td>
       <td style="width:36px;text-align:center" onclick="event.stopPropagation()">
-        <button data-cmt-id="0001234020" onclick="openCommentEdit('0001234020',this)" style="background:none;border:none;cursor:pointer;font-size:13px;padding:2px;color:#bbb" title="Add note">···</button>
+        <button data-cmt-id="0001234020" onclick="openCommentEdit('0001234020',this)" style="background:none;border:none;cursor:pointer;font-size:13px;padding:2px;color:#1B90FF" title="Note: test 3 before upload new file">💬</button>
       </td>
       <td style="width:88px" onclick="event.stopPropagation()">
         <a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001234020" target="_blank">See Playbook ↗</a>
@@ -1184,6 +1184,29 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
       </td>
       <td style="width:88px" onclick="event.stopPropagation()">
         <a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001099427" target="_blank">See Playbook ↗</a>
+      </td>
+    </tr><tr onclick="openDrill('cust','0050045368')">
+      <td style="width:36px;text-align:center" onclick="event.stopPropagation()">
+        <button class="star-btn starred" data-crmid="0050045368" onclick="toggleMark('0050045368')" title="Unmark priority">★</button>
+      </td>
+      <td style="width:80px;color:var(--gm);font-size:10px">0050045368</td>
+      <td style="width:16%">Ocean Network Express Pte. Ltd.</td>
+      <td style="width:65px">South East Asia</td>
+      <td style="width:12%"><span class="pt pt-P1" style="font-size:9px">P1</span> <span style="color:var(--gd)">CW Qualified &amp; Positioned</span></td>
+      <td style="max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px;color:var(--gd)" title="Step 2 — Position Autonomous Suite, shortlist assistants per domain and capture further interest">Step 2 — Position Autonomous Suite, shortlist assistants per domain and capture further interest</td>
+      <td style="width:65px;color:var(--gd)">EA</td>
+      <td style="width:12%;color:var(--gd)">Aditya Krishan Nanda</td>
+      <td style="width:60px;color:var(--gd)"> Other</td>
+      <td style="width:50px;font-size:10px;text-align:center;color:var(--gm);font-weight:400">No</td>
+      <td style="width:50px;font-size:10px;text-align:center;color:#0DAD5B;font-weight:600">Yes</td>
+      <td style="width:80px;font-size:9.5px;color:#E87E04">Warning</td>
+      <td style="width:48px">CW 49</td>
+      <td style="width:60px"><span class="sd sd-d"></span>Not Active</td>
+      <td style="width:36px;text-align:center" onclick="event.stopPropagation()">
+        <button data-cmt-id="0050045368" onclick="openCommentEdit('0050045368',this)" style="background:none;border:none;cursor:pointer;font-size:13px;padding:2px;color:#bbb" title="Add note">···</button>
+      </td>
+      <td style="width:88px" onclick="event.stopPropagation()">
+        <a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0050045368" target="_blank">See Playbook ↗</a>
       </td>
     </tr><tr onclick="openDrill('cust','0007083950')">
       <td style="width:36px;text-align:center" onclick="event.stopPropagation()">
@@ -4019,4 +4042,4 @@ updateAll();
 </script>
 
 
-<div id="ghToast" style="position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: rgb(0, 42, 134); color: rgb(255, 255, 255); padding: 9px 20px; border-radius: 20px; font-size: 12px; font-weight: 500; z-index: 600; box-shadow: rgba(0, 0, 0, 0.2) 0px 4px 16px; opacity: 1; transition: opacity 0.2s; pointer-events: none;">✓ Dashboard committed! (4af61af) — Hard-refresh GitHub Pages in ~1 min.</div></body></html>
+<div id="ghToast" style="position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: rgb(0, 42, 134); color: rgb(255, 255, 255); padding: 9px 20px; border-radius: 20px; font-size: 12px; font-weight: 500; z-index: 600; box-shadow: rgba(0, 0, 0, 0.2) 0px 4px 16px; opacity: 1; transition: opacity 0.2s; pointer-events: none;">✓ 278 customers loaded — dashboard refreshed!</div></body></html>
