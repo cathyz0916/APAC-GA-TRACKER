@@ -1,6 +1,6 @@
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>APAC GA Movement Tracker — 2026-12-08 11:39 UTC</title>
+<title>APAC GA Movement Tracker — 2026-12-08 11:45 UTC</title>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
@@ -200,11 +200,12 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
 .dd-tbl tbody tr:hover{background:#F0F7FF}
 .dd-tbl tbody td{font-size:11px;padding:7px 10px;border-bottom:1px solid var(--gl);color:#000;white-space:nowrap}
 /* Sticky frozen columns — drill panel */
-.d-f1,.d-f2,.d-f3,.d-f4{position:sticky;z-index:4;background:inherit}
+.d-f1,.d-f2,.d-f3,.d-f4{position:sticky;z-index:4;background:#fff}
 .d-f1{left:0;min-width:36px;max-width:36px}
 .d-f2{left:36px;min-width:80px;max-width:80px}
 .d-f3{left:116px;min-width:160px;max-width:160px}
 .d-f4{left:276px;min-width:65px;max-width:65px;border-right:2px solid var(--b4)}
+.dd-tbl tbody tr:hover .d-f1,.dd-tbl tbody tr:hover .d-f2,.dd-tbl tbody tr:hover .d-f3,.dd-tbl tbody tr:hover .d-f4{background:#F0F7FF}
 
 .sd{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px}
 .sd-a{background:var(--green)}.sd-d{background:var(--red)}
@@ -411,10 +412,10 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
     </div>
   </div>
   <div style="display:flex;align-items:center;gap:8px">
-    <a href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker" target="_blank" style="background: rgba(255, 255, 255, 0.18); border: 1px solid rgba(255, 255, 255, 0.35); color: rgb(255, 255, 255); font-size: 11px; padding: 5px 13px; border-radius: 14px; text-decoration: none; white-space: nowrap; transition: background 0.15s;" onmouseover="this.style.background='rgba(255,255,255,.28)'" onmouseout="this.style.background='rgba(255,255,255,.18)'">
+    <a href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker" target="_blank" style="background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:11px;padding:5px 13px;border-radius:14px;text-decoration:none;white-space:nowrap;transition:background .15s" onmouseover="this.style.background='rgba(255,255,255,.28)'" onmouseout="this.style.background='rgba(255,255,255,.18)'">
       Global GA Tracker ↗
     </a>
-    <a href="https://sap.sharepoint.com/:x:/r/teams/AutonomousEnterpriseGA-GDHAPAC/Shared%20Documents/Autonomous%20Enterprise%20GA%20-%20GDH%20APAC/2%20-%20Program%20Tracker/GDH_APAC_GA_Customer_Tracker_Weekly.xlsx?d=w11e307bb2bd54b57b4ddb518951d0e54&amp;csf=1&amp;web=1&amp;e=0iyh1W" target="_blank" style="background: rgba(255, 255, 255, 0.18); border: 1px solid rgba(255, 255, 255, 0.35); color: rgb(255, 255, 255); font-size: 11px; padding: 5px 13px; border-radius: 14px; text-decoration: none; white-space: nowrap; transition: background 0.15s;" onmouseover="this.style.background='rgba(255,255,255,.28)'" onmouseout="this.style.background='rgba(255,255,255,.18)'">
+    <a href="https://sap.sharepoint.com/:x:/r/teams/AutonomousEnterpriseGA-GDHAPAC/Shared%20Documents/Autonomous%20Enterprise%20GA%20-%20GDH%20APAC/2%20-%20Program%20Tracker/GDH_APAC_GA_Customer_Tracker_Weekly.xlsx?d=w11e307bb2bd54b57b4ddb518951d0e54&amp;csf=1&amp;web=1&amp;e=0iyh1W" target="_blank" style="background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:11px;padding:5px 13px;border-radius:14px;text-decoration:none;white-space:nowrap;transition:background .15s" onmouseover="this.style.background='rgba(255,255,255,.28)'" onmouseout="this.style.background='rgba(255,255,255,.18)'">
       GDH Report 📊
     </a>
     <div class="hdr-badge" id="hdrBadge">CW 49 · 201 customers</div>
@@ -491,8 +492,8 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
       <div class="srch-box" id="srchBoxCustomer">
         <span class="srch-icon">🔍</span>
         <input class="srch-inp" id="srchCustomer" placeholder="Customer Name" oninput="onSearch();showDD('srchCustomer','customer')" onfocus="showDD('srchCustomer','customer')" onkeydown="handleSearchKey(event,'srchCustomer')" autocomplete="off">
-        <button class="srch-clr" id="srchCustomerClr" onclick="clearSearch('srchCustomer')" style="display: none;">✕</button>
-        <div class="srch-dd" id="ddCustomer"><div class="srch-dd-item" data-val="Lion Pty Ltd" data-idx="0" onmousedown="pickDD(event,'srchCustomer')" onmouseover="hovDD('srchCustomer',0)"><mark>Lion</mark> Pty Ltd</div></div>
+        <button class="srch-clr" id="srchCustomerClr" onclick="clearSearch('srchCustomer')" style="display:none">✕</button>
+        <div class="srch-dd" id="ddCustomer"></div>
       </div>
 
       <div class="srch-box" id="srchBoxResponsible">
@@ -515,7 +516,7 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
   <!-- Active selection row — inside sticky .fb so always visible below filters -->
   <div class="sel-bar" id="selBar">
     <span style="font-weight:600;font-size:11px;white-space:nowrap">Active selection:</span>
-    <span id="selTags" style="display:flex;flex-wrap:wrap;gap:5px;flex:1"><span class="sel-tag">Customer: "lion"<button onclick="window._sc[0]()">×</button></span></span>
+    <span id="selTags" style="display:flex;flex-wrap:wrap;gap:5px;flex:1"></span>
     <span class="sel-clear" onclick="clearSel()" style="margin-left:auto;white-space:nowrap">✕ Clear selections</span>
   </div>
 </div><!-- end .fb -->
@@ -1793,13 +1794,13 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
         <button data-cmt-id="0000161430" onclick="openCommentEdit('0000161430',this)" style="background:none;border:none;cursor:pointer;font-size:13px;padding:2px;color:#bbb" title="Add note">···</button>
       </td>
       <td style="text-align:center" onclick="event.stopPropagation()">
-        <button class="exp-btn" data-crmid="0000161430" onclick="toggleExpand('0000161430')" style="background:none;border:none;cursor:pointer;font-size:12px;color:#ddd;padding:2px" title="Show GDH details">▾</button>
+        <button class="exp-btn" data-crmid="0000161430" onclick="toggleExpand('0000161430')" style="background:none;border:none;cursor:pointer;font-size:12px;color:#ddd;padding:2px" title="Show GDH details">▸</button>
       </td>
       <td onclick="event.stopPropagation()">
         <a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0000161430" target="_blank">Playbook ↗</a>
       </td>
     </tr>
-    <tr id="dr-0000161430" style="display:;background:#f7faff">
+    <tr id="dr-0000161430" style="display:none;background:#f7faff">
       <td colspan="99" style="padding:8px 16px 12px 48px;border-bottom:2px solid var(--b2)">
         <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px 24px;font-size:11px">
           <div><div style="color:var(--gm);font-size:9px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:2px">CRM ID</div><div style="font-size:10px;color:#999">0000161430</div></div>
@@ -6668,13 +6669,13 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
         <button data-cmt-id="0007252500" onclick="openCommentEdit('0007252500',this)" style="background:none;border:none;cursor:pointer;font-size:13px;padding:2px;color:#bbb" title="Add note">···</button>
       </td>
       <td style="text-align:center" onclick="event.stopPropagation()">
-        <button class="exp-btn" data-crmid="0007252500" onclick="toggleExpand('0007252500')" style="background:none;border:none;cursor:pointer;font-size:12px;color:#ddd;padding:2px" title="Show GDH details">▾</button>
+        <button class="exp-btn" data-crmid="0007252500" onclick="toggleExpand('0007252500')" style="background:none;border:none;cursor:pointer;font-size:12px;color:#ddd;padding:2px" title="Show GDH details">▸</button>
       </td>
       <td onclick="event.stopPropagation()">
         <a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0007252500" target="_blank">Playbook ↗</a>
       </td>
     </tr>
-    <tr id="dr-0007252500" style="display:;background:#f7faff">
+    <tr id="dr-0007252500" style="display:none;background:#f7faff">
       <td colspan="99" style="padding:8px 16px 12px 48px;border-bottom:2px solid var(--b2)">
         <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px 24px;font-size:11px">
           <div><div style="color:var(--gm);font-size:9px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:2px">CRM ID</div><div style="font-size:10px;color:#999">0007252500</div></div>
@@ -9077,21 +9078,1099 @@ select.fsel.active{border-color:var(--b10);background-color:#EBF5FF;color:var(--
 
 <div class="footer">SAP Internal &nbsp;·&nbsp; Data source: GA Customers workbook &nbsp;·&nbsp; APAC only</div>
 
-<div class="dd-ov" id="ddOv" onclick="closeDrill()"></div>
+<div class="dd-ov" id="ddOv" onclick="closeDrill()" style="display: none;"></div>
 <div class="dd-pn" id="ddPn">
   <div class="dd-hdr">
-    <div><h3 id="ddTtl">Account Detail</h3><div class="dd-meta" id="ddMeta"></div></div>
+    <div><h3 id="ddTtl">EA-Led · CW Qualified &amp; Positioned — CW 49</h3><div class="dd-meta" id="ddMeta">45 customers</div></div>
     <div style="display:flex;align-items:center;gap:8px">
-      <button id="ddExportBtn" onclick="exportDrillToExcel()" style="background:#0070F2;color:#fff;border:none;border-radius:6px;padding:4px 12px;font-size:11px;font-weight:600;cursor:pointer">
-        ↓ Export rows
-      </button>
+      <button id="ddExportBtn" onclick="exportDrillToExcel()" style="background:#0070F2;color:#fff;border:none;border-radius:6px;padding:4px 12px;font-size:11px;font-weight:600;cursor:pointer">↓ Export 45 rows</button>
       <button class="dd-x" onclick="closeDrill()">✕</button>
     </div>
   </div>
   <div class="dd-body">
     <table class="dd-tbl">
-      <thead><tr><th>★</th><th>CRM ID</th><th>Customer</th><th>MU</th><th>Phase</th><th>Step</th><th>Role</th><th>Responsible</th><th>Industry</th><th>Priority</th><th>CW</th><th>Status</th><th>See Playbook</th></tr></thead>
-      <tbody id="ddBody"></tbody>
+      <thead><tr><th class="d-f1">★</th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('crmId')" class="d-f2">CRM ID<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('customer')" class="d-f3">Customer<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('mu')" class="d-f4">MU<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('phase')">Phase<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('step')">Stage — Name<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('role')">Role<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('responsible')">Responsible<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('industry')">Industry<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('priority')">Priority<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('sp')">SP/PE/Max<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('j4c')">J4C<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('smj')">SMJ<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('cw')">CW<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="cursor:pointer;white-space:nowrap;user-select:none" onclick="ddSortBy('status')">Status<span style="color:var(--gl);font-size:9px"> ⇅</span></th><th style="min-width:90px">Domain</th><th style="min-width:110px">GDH Account SPOC</th><th style="min-width:110px">GDH Tech SPOC</th><th style="min-width:140px">Assistants In Scope</th><th style="min-width:160px">Joule Status</th><th style="min-width:200px">GDH Tracker Note</th><th style="min-width:160px">My Note</th><th style="min-width:80px">Playbook</th></tr></thead>
+      <tbody id="ddBody"><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0005349508" onclick="toggleMark('0005349508')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0005349508</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Akums Drugs &amp; Pharmaceuticals Limited">Akums Drugs &amp; Pharmaceuticals Limited</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 2 — Position Autonomous Suite, shortlist assistants per domain and capture further interest</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Shubham Srivastava</td>
+      <td style="color:#666">Life Sciences</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 47</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0005349508',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0005349508" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn starred" data-crmid="0003390002" onclick="toggleMark('0003390002')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0003390002</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Ashok Leyland Ltd">Ashok Leyland Ltd</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Kavitha S; Megha Goel</td>
+      <td style="color:#666">Automotive</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#aaa">—</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><div style="background:#EBF5FF;border-left:2px solid #1B90FF;padding:4px 6px;border-radius:3px;font-size:9.5px;white-space:pre-wrap;max-height:80px;overflow-y:auto">testing 1</div><button onclick="openCommentEdit('0003390002',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">Edit</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0003390002" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001102427" onclick="toggleMark('0001102427')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001102427</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Bangchak Corporation Public Company Limited">Bangchak Corporation Public Company Limited</td>
+      <td class="d-f4">South East Asia</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Boonsom Laorrattanasak</td>
+      <td style="color:#666">Oil, Gas and Energy</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 47</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001102427',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001102427" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001174913" onclick="toggleMark('0001174913')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001174913</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Banpu Public Company Limited">Banpu Public Company Limited</td>
+      <td class="d-f4">South East Asia</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Paran Puntechakul</td>
+      <td style="color:#666">Mill Products and Mining</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001174913',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001174913" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0003248154" onclick="toggleMark('0003248154')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0003248154</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Bennett Coleman &amp; Company Ltd">Bennett Coleman &amp; Company Ltd</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Shubham Srivastava</td>
+      <td style="color:#666">Media</td>
+      <td>Priority 3</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 47</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0003248154',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0003248154" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0000161430" onclick="toggleMark('0000161430')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0000161430</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="BHP GROUP OPERATIONS PTY LTD">BHP GROUP OPERATIONS PTY LTD</td>
+      <td class="d-f4">ANZ</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Paul Craigie</td>
+      <td style="color:#666">Mining</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 46</td>
+      <td><span class="sd sd-a"></span>Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">HCM</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">Iftikhar Ahmed</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()"><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> HR Service Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[HCM]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> HR System Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[HCM]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Performance &amp; Goals Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[HCM]</span></div></td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0000161430',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0000161430" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0026495172" onclick="toggleMark('0026495172')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0026495172</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Epsilon Carbon Private Limited">Epsilon Carbon Private Limited</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Prashant Agarwal</td>
+      <td style="color:#666">Chemicals</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0026495172',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0026495172" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn starred" data-crmid="0001206658" onclick="toggleMark('0001206658')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001206658</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Fonterra">Fonterra</td>
+      <td class="d-f4">ANZ</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Klaus David; Michelle Sutton</td>
+      <td style="color:#666">Agribusiness</td>
+      <td><span style="color:#E87E04;font-weight:600">★ Top 100</span></td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 44</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><div style="background:#EBF5FF;border-left:2px solid #1B90FF;padding:4px 6px;border-radius:3px;font-size:9.5px;white-space:pre-wrap;max-height:80px;overflow-y:auto">test 2</div><button onclick="openCommentEdit('0001206658',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">Edit</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001206658" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001110223" onclick="toggleMark('0001110223')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001110223</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Foodstuffs North Island Limited">Foodstuffs North Island Limited</td>
+      <td class="d-f4">ANZ</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Michelle Sutton; Pedro Finger de Souza</td>
+      <td style="color:#666">Retail</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001110223',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001110223" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001137795" onclick="toggleMark('0001137795')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001137795</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Gail India Ltd">Gail India Ltd</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Poonam Kohli;</td>
+      <td style="color:#666">Oil, Gas and Energy</td>
+      <td>Priority 2</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 46</td>
+      <td><span class="sd sd-d"></span>Dropped</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001137795',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001137795" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0004941871" onclick="toggleMark('0004941871')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0004941871</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="GMR Enterprises PRIVATE LIMITED">GMR Enterprises PRIVATE LIMITED</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Rohit Khan</td>
+      <td style="color:#666">Engineering, Construction and Operation</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 45</td>
+      <td><span class="sd sd-d"></span>Dropped</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0004941871',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0004941871" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001143604" onclick="toggleMark('0001143604')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001143604</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="GrainCorp Operations Limited">GrainCorp Operations Limited</td>
+      <td class="d-f4">ANZ</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Ava Kodeiri</td>
+      <td style="color:#666">Consumer Products</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001143604',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001143604" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0003401957" onclick="toggleMark('0003401957')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0003401957</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Honda Motor Co., Ltd.">Honda Motor Co., Ltd.</td>
+      <td class="d-f4">Japan</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Shuichi Yamazaki</td>
+      <td style="color:#666">Automotive</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 45</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0003401957',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0003401957" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001160685" onclick="toggleMark('0001160685')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001160685</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Hong Kong Aero Engine Services Ltd">Hong Kong Aero Engine Services Ltd</td>
+      <td class="d-f4">G.China</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 2 — Position Autonomous Suite, shortlist assistants per domain and capture further interest</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Kelly Cai</td>
+      <td style="color:#666">Travel and Transportation</td>
+      <td>Priority 3</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">HCM</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">Guo, Steven</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()"><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Performance &amp; Goals Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[HCM]</span></div></td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001160685',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001160685" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001095075" onclick="toggleMark('0001095075')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001095075</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Insurance Australia Limited">Insurance Australia Limited</td>
+      <td class="d-f4">ANZ</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Lukas Hoffmann</td>
+      <td style="color:#666">Insurance</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 46</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001095075',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001095075" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001124670" onclick="toggleMark('0001124670')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001124670</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Kao Corporation">Kao Corporation</td>
+      <td class="d-f4">Japan</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Yoshifumi Kamiya</td>
+      <td style="color:#666">Consumer Products</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001124670',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001124670" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001094046" onclick="toggleMark('0001094046')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001094046</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Kawasaki Heavy Industries, Ltd.">Kawasaki Heavy Industries, Ltd.</td>
+      <td class="d-f4">Japan</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Xiao Deng; Mark McIntyre</td>
+      <td style="color:#666">Industrial Manufacturing</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 47</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001094046',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001094046" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001943721" onclick="toggleMark('0001943721')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001943721</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="LG Chem Ltd">LG Chem Ltd</td>
+      <td class="d-f4">Korea</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Yoon Ho Kim</td>
+      <td style="color:#666">Chemicals</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 45</td>
+      <td><span class="sd sd-d"></span>Dropped</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001943721',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001943721" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001233326" onclick="toggleMark('0001233326')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001233326</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="LG H&amp;H Co., Ltd.">LG H&amp;H Co., Ltd.</td>
+      <td class="d-f4">Korea</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Cheolmin Lim</td>
+      <td style="color:#666">Consumer Products</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#aaa">—</td>
+      <td>CW 45</td>
+      <td><span class="sd sd-d"></span>Dropped</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001233326',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001233326" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001216583" onclick="toggleMark('0001216583')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001216583</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Marubeni IT Solutions Inc.">Marubeni IT Solutions Inc.</td>
+      <td class="d-f4">Japan</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Toru Hata</td>
+      <td style="color:#666">Professional Services</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001216583',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001216583" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0024840885" onclick="toggleMark('0024840885')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0024840885</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="MAYA Philippines Inc.">MAYA Philippines Inc.</td>
+      <td class="d-f4">South East Asia</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Ralph Edward de Jesus</td>
+      <td style="color:#666">Professional Services</td>
+      <td>Priority 2</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 46</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0024840885',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0024840885" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0007551602" onclick="toggleMark('0007551602')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0007551602</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Megha Engineering and Infrastructures Ltd.">Megha Engineering and Infrastructures Ltd.</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Prashant Agarwal</td>
+      <td style="color:#666">Engineering, Construction and Operation</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0007551602',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0007551602" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001150718" onclick="toggleMark('0001150718')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001150718</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Mitsui O.S.K. Lines, Ltd.">Mitsui O.S.K. Lines, Ltd.</td>
+      <td class="d-f4">Japan</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Nobuyasu Oguro</td>
+      <td style="color:#666">Travel and Transportation</td>
+      <td><span style="color:#E87E04;font-weight:600">★ Top 100</span></td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001150718',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001150718" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0002653695" onclick="toggleMark('0002653695')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0002653695</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Neuland Laboratories Ltd">Neuland Laboratories Ltd</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 2 — Position Autonomous Suite, shortlist assistants per domain and capture further interest</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Shubham Srivastava</td>
+      <td style="color:#666">Life Sciences</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 47</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0002653695',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0002653695" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn starred" data-crmid="0001099427" onclick="toggleMark('0001099427')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001099427</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="NSK, Ltd.">NSK, Ltd.</td>
+      <td class="d-f4">Japan</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Nanae Amano</td>
+      <td style="color:#666">Automotive</td>
+      <td><span style="color:#E87E04;font-weight:600">★ Top 100</span></td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 46</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001099427',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001099427" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0050045368" onclick="toggleMark('0050045368')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0050045368</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Ocean Network Express Pte. Ltd.">Ocean Network Express Pte. Ltd.</td>
+      <td class="d-f4">South East Asia</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 2 — Position Autonomous Suite, shortlist assistants per domain and capture further interest</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Aditya Krishan Nanda</td>
+      <td style="color:#666">Travel and Transportation</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0050045368',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0050045368" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001230211" onclick="toggleMark('0001230211')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001230211</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="OMRON Corporation">OMRON Corporation</td>
+      <td class="d-f4">Japan</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Naomi Hasegawa</td>
+      <td style="color:#666">High Tech</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001230211',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001230211" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001147280" onclick="toggleMark('0001147280')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001147280</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Osotspa Public Company Limited">Osotspa Public Company Limited</td>
+      <td class="d-f4">South East Asia</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Paran Puntechakul</td>
+      <td style="color:#666">Consumer Products</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001147280',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001147280" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0050461214" onclick="toggleMark('0050461214')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0050461214</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="PARADEEP PHOSPHATES LTD">PARADEEP PHOSPHATES LTD</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Prashant Agarwal</td>
+      <td style="color:#666">Chemicals</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0050461214',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0050461214" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0006654823" onclick="toggleMark('0006654823')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0006654823</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Pegatron Corporation">Pegatron Corporation</td>
+      <td class="d-f4">G.China</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Stephen Huang; Huang, Vicky</td>
+      <td style="color:#666">High Tech</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 47</td>
+      <td><span class="sd sd-d"></span>Dropped</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0006654823',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0006654823" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0002086326" onclick="toggleMark('0002086326')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0002086326</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Piramal Pharma Limited">Piramal Pharma Limited</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Shubham Srivastava</td>
+      <td style="color:#666">Life Sciences</td>
+      <td>Priority 3</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 47</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0002086326',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0002086326" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001170417" onclick="toggleMark('0001170417')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001170417</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Radico Khaitan Ltd">Radico Khaitan Ltd</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Shubham Srivastava</td>
+      <td style="color:#666">Consumer Products</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 47</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()"><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> HR Service Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[HCM]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> HR System Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[HCM]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Accounts Payable Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Finance]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Accounts Receivable Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Finance]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Financial Closing Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Finance]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Sales Operations Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Finance]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Asset Operations Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Supply Chain]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Receiving Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Spend]</span></div></td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001170417',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001170417" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0050749666" onclick="toggleMark('0050749666')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0050749666</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="RPSG Ventures Limited">RPSG Ventures Limited</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Nitin Shah</td>
+      <td style="color:#666">Professional Services</td>
+      <td><span style="color:#E87E04;font-weight:600">★ Top 100</span></td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 46</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0050749666',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0050749666" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0002491753" onclick="toggleMark('0002491753')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0002491753</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Sansiri Public Company Limited">Sansiri Public Company Limited</td>
+      <td class="d-f4">South East Asia</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Paran Puntechakul</td>
+      <td style="color:#666">Engineering, Construction and Operation</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0002491753',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0002491753" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001106362" onclick="toggleMark('0001106362')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001106362</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Sekisui Chemical Co., Ltd.">Sekisui Chemical Co., Ltd.</td>
+      <td class="d-f4">Japan</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Satoshi Uchino</td>
+      <td style="color:#666">Engineering, Construction and Operation</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001106362',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001106362" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001099341" onclick="toggleMark('0001099341')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001099341</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Shiseido Company, Limited">Shiseido Company, Limited</td>
+      <td class="d-f4">Japan</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Yukari Osanai; Thomas Puttrich</td>
+      <td style="color:#666">Consumer Products</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001099341',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001099341" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0033956323" onclick="toggleMark('0033956323')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0033956323</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="SUMMIT DIGITEL INFRASTRUCTURE LIMITED">SUMMIT DIGITEL INFRASTRUCTURE LIMITED</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Meenal Pathak</td>
+      <td style="color:#666">Telecommunications</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#aaa">—</td>
+      <td>CW 46</td>
+      <td><span class="sd sd-d"></span>Paused / Blocked</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0033956323',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0033956323" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0007340721" onclick="toggleMark('0007340721')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0007340721</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="SUZUKI MOTOR CORPORATION.">SUZUKI MOTOR CORPORATION.</td>
+      <td class="d-f4">Japan</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Daisuke Ikeda; Ryoga Nishiyama</td>
+      <td style="color:#666">Automotive</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0007340721',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0007340721" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0003305042" onclick="toggleMark('0003305042')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0003305042</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Tata Autocomp Systems Ltd">Tata Autocomp Systems Ltd</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Jignesh Rai</td>
+      <td style="color:#666">Automotive</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0003305042',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0003305042" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001139577" onclick="toggleMark('0001139577')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001139577</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Tata Chemicals Limited">Tata Chemicals Limited</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Ramanujam B R; Sheldon Vaz</td>
+      <td style="color:#666">Chemicals</td>
+      <td>na</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 46</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001139577',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001139577" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001091059" onclick="toggleMark('0001091059')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001091059</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="TATA CONSULTING SERVICES">TATA CONSULTING SERVICES</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Ramanujam B R</td>
+      <td style="color:#666">Professional Services</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 45</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001091059',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001091059" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0050841017" onclick="toggleMark('0050841017')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0050841017</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="TATA MOTORS DIGITAL.AI LABS LIMITED">TATA MOTORS DIGITAL.AI LABS LIMITED</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Nitin Shah</td>
+      <td style="color:#666">Professional Services</td>
+      <td><span style="color:#E87E04;font-weight:600">★ Top 100</span></td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:10px;text-align:center;color:#0DAD5B">Yes</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 46</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#1B90FF;font-weight:600">#N/A</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0050841017',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0050841017" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001152192" onclick="toggleMark('0001152192')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001152192</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Vedanta Limited">Vedanta Limited</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Madhu Vaidyar; Amandeep Kaur Budhiraja</td>
+      <td style="color:#666">Mill Products and Mining</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-a"></span>Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001152192',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001152192" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0022803455" onclick="toggleMark('0022803455')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0022803455</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Wipro Enterprises Private Limited">Wipro Enterprises Private Limited</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 1 — CW Qualified</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Bhupender Chugh</td>
+      <td style="color:#666">Utilities</td>
+      <td><span style="color:#E87E04;font-weight:600">★ Top 100</span></td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 49</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()"><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Accounts Payable Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Finance]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Financial Planning Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Finance]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Financial Consolidation Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Finance]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Planning Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[SCM]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Logistics Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[SCM]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Buying Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Spend]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Procurement Contract Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Spend]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Requisition Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Spend]</span></div><div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">•</span> Sourcing Assistant <span style="color:var(--gm)">——</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">[Spend]</span></div></td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0022803455',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0022803455" target="_blank">Playbook ↗</a></td>
+    </tr><tr>
+      <td class="d-f1" onclick="event.stopPropagation()"><button class="star-btn" data-crmid="0001176119" onclick="toggleMark('0001176119')">★</button></td>
+      <td class="d-f2" style="color:#999;font-size:10px">0001176119</td>
+      <td class="d-f3" style="font-weight:500;max-width:160px;overflow:hidden;text-overflow:ellipsis" title="Wockhardt Limited">Wockhardt Limited</td>
+      <td class="d-f4">India</td>
+      <td><span class="pt pt-P1" style="font-size:9.5px">P1</span> <span style="color:var(--gd);font-size:10.5px">CW Qualified &amp; Positioned</span></td>
+      <td style="color:#666;font-size:10px;white-space:normal">Step 3 — Raise awareness: SAP Managed Joule is a critical path forward and depends on SAP Cloud Identity Services</td>
+      <td style="color:#666">EA</td>
+      <td style="color:#666;max-width:130px;overflow:hidden;text-overflow:ellipsis">Shubham Srivastava</td>
+      <td style="color:#666">Life Sciences</td>
+      <td>Other</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:10px;text-align:center;color:#aaa">No</td>
+      <td style="font-size:9px;color:#E87E04">Warning</td>
+      <td>CW 47</td>
+      <td><span class="sd sd-d"></span>Not Active</td>
+      <td style="font-size:10px;color:#ccc;font-weight:400">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px">—</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">—</td>
+      <td style="font-size:9.5px">—</td>
+      <td style="min-width:200px" onclick="event.stopPropagation()"><span style="color:#ccc;font-size:10px">No GDH note</span></td>
+      <td style="min-width:160px" onclick="event.stopPropagation()"><button onclick="openCommentEdit('0001176119',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">+ Note</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="https://customer-validation-approuter.cfapps.us10-001.hana.ondemand.com/?tab=gatracker&amp;customer=0001176119" target="_blank">Playbook ↗</a></td>
+    </tr></tbody>
     </table>
   </div>
 </div>
@@ -9154,7 +10233,7 @@ function toggleExpand(id){if(EXPANDED_ROWS.has(id)){EXPANDED_ROWS.delete(id);}el
 let NOMINATIONS_DATA=/*NOMINATIONS_START*/{"0001130632":{"byDomain":{"Autonomous Finance":["Financial Closing Assistant","Sales Operations Assistant","Accounts Receivable Assistant"],"Autonomous Supply Chain":["Asset Operations Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Rajeev Kumar","gdhTechSpoc":"Sauvik Roy","jouleWorkSt":"Joule Work provisioning completed for Non-prod","jouleStudioSt":"Complete","jouleDesktopSt":"Complete","trackerComment":"18.11 Zain: Connected with Rajeev, requested update on excel. Discussion due today/tomorrow"},"0003114817":{"byDomain":{"Autonomous HCM":["HR Service Assistant","HR System Assistant","Performance and Goals Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Hari Nair","gdhTechSpoc":"Gangadhar Vegi","jouleReadinessSt":"Requested","jouleReadinessDelivered":"46344","trackerComment":"19.11: SMJ activation session being planned","gdhDomainSpoc":"46359"},"0001107564":{"byDomain":{"Autonomous HCM":["HR System Assistant","Performance and Goals Assistant","HR Service Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Hari Nair","gdhTechSpoc":"Gangadhar Vegi","jouleReadinessSt":"In Progress","jouleReadinessDelivered":"46346","trackerComment":"19.11: Joule readiness session is being planned"},"0001142864":{"byDomain":{"Autonomous Finance":["Billing Assistant","Financial Closing Assistant","Sales Operations Assistant","Accounts Receivable Assistant","Tax and Compliance Assistant"],"Autonomous HCM":["HR Service Assistant","Performance and Goals Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Rick Tan","gdhTechSpoc":"Srikanth T","jouleReadinessSt":"In Progress","trackerComment":"18.11 Zain: Rick on medical, dropped a note will connect once he's back, else reach out to Carola"},"0003860293":{"byDomain":{"Autonomous Spend":["Receiving Assistant","Sourcing Event Agent","Sourcing Negotiation Agent","Sourcing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Wei Hong Ting","gdhTechSpoc":"Thavidaboina, Srikanth","jouleWorkSt":"In Progress","jouleStudioSt":"In Progress","jouleDesktopSt":"In Progress","jouleMobileSt":"In Progress","jouleReadinessSt":"In Progress","trackerComment":"4.12 WH: New agent Bid Analaysis Agent has been requested by customer to add as Scope but it is not available in the CVT. These 2 agents are available\n- Sourcing Event Agent\n- Sourcing Negotiation Agent\n2.12 WH: JRS is currently at the IAM stage, with SMJ resource allocation pending. An email has also been sent to Gangadhar and Cynthia to follow up on the assignment of SMJ resources.\n19.11 WH: The agents Sourcing Event Agent and Sourcing Negotiation Agent are not able to update in playbook. One-pager updated\n18.11 Zain: Have 3 customers, focusing on Brunei now, will update the excel."},"0007252500":{"byDomain":{"Autonomous HCM":["HR Service Assistant","HR System Assistant","Performance and Goals Assistant"],"Autonomous Finance":["Accounts Receivable Assistant","Cash and Treasury Assistant","Financial Closing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Lindsay Oates","gdhDomainSpoc":"Ajeet Kumar Agarwal","jouleReadinessSt":"Completed","trackerComment":"02/12 - Activation rescheduled for Monday 7th December\n26/11 - GK/Sunny (Shonali's team) positioned to commence activation Mon 30th Nov. Then coordinate with Steven (CSM) to look at SF agents, likely in January, as busy with an update from S4 Hana 2023 FPS01 to 03.\n23/11 - Primary focus on activating the AI Core as customer wanting to get quick access to Joule Studio, Work and J4C. Will subsequently look at SuccessFactors agents and then Finance."},"0014381169":{"byDomain":{"Autonomous Finance":["Financial Closing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Kim, David Hyoki","gdhTechSpoc":"Kwon, Soon Woong"},"0050029401":{"byDomain":{"Autonomous Finance":["Billing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Kim, David Hyoki","gdhTechSpoc":"Kwon, Soon Woong"},"0004412571":{"byDomain":{"Autonomous Finance":["Financial Closing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Sathyamoorthy Natarajan","gdhTechSpoc":"Chauhan, Krishan Singh","jouleWorkSt":"Activation in progress","jouleStudioSt":"Activation in progress","jouleDesktopSt":"Activation in Progress","jouleReadinessSt":"Planned to start from 19-11-2027","trackerComment":"1. First meeting with customer completed on 19-11-2026 for CMJ-SMJ migration, requirements and steps explained, Further meetings will be scheduled to track the porgress."},"0011396304":{"byDomain":{"Autonomous Finance":["Financial Closing Assistant","Cash and Treasury Assistant"],"Autonomous Spend":["Purchasing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Kim, David Hyoki","gdhTechSpoc":"Kwon, Soon Woong"},"0002504164":{"byDomain":{"Autonomous Finance":["Accounts Payable Assistant","Financial Closing Assistant","Accounts Receivable Assistant"],"Autonomous Supply Chain":["Asset Operations Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Neal Tarditi","gdhTechSpoc":"chancellor.sy@sap.com","jouleWorkSt":"Joule roll out by end of January"},"0001250893":{"byDomain":{"Autonomous Supply Chain":["Asset Operations Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Sarah Mingon","gdhTechSpoc":"Priyank Gaddala","trackerComment":"Assistant demo to be held by 3 Dec so Customer can confirm Agent selection"},"0001086748":{"byDomain":{"Autonomous HCM":["HR Service Assistant","Performance and Goals Assistant"],"Autonomous Finance":["Accounts Receivable Assistant","Accounts Payable Assistant","Cash and Treasury Assistant","Financial Closing Assistant"],"Autonomous Spend":["Expense Management Assistant","Supplier Management Assistant"]},"source":"combined","gdhAccountSpoc":"Alexander Bauer","gdhTechSpoc":"Sunny Sun","trackerComment":"18/11 - @Arun, we need to discuss ( Deepak KN )"},"0004029398":{"byDomain":{"Autonomous HCM":["HR System Assistant","HR Service Assistant","Performance and Goals Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Wei Hong Ting","gdhTechSpoc":"Saudamini Mishra, Judy Xue","jouleReadinessSt":"In Progress","trackerComment":"19.11 One-pager updated\n2.12 Currently at the JRS stage. The customer has requested the completion of the security and audit checklist. The SMJ SME is working with the EA and JRS SMEs to review the checklist before submitting it by this Friday. Once submitted, the SMJ provisioning process can begin."},"0005526959":{"byDomain":{"Autonomous Spend":["Sourcing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Leonard Tan","gdhTechSpoc":"Roy Guan"},"0011932698":{"byDomain":{"Autonomous Finance":["Financial Closing Assistant","Accounts Payable Assistant","Accounts Receivable Assistant","Cash and Treasury Assistant","Sales Operations Assistant","Financial Planning Assistant","Billing Assistant","Financial Consolidation Assistant","Recurring Receivable Assistant","Expense Management Assistant"],"Autonomous HCM":["Career and Talent Development Assistant","Compensation Assistant","Core HR Assistant","External Workforce Assistant","HR Knowledge Assistant","HR Service Assistant","HR System Assistant","Learning Assistant","Onboarding Assistant","Payroll Assistant","People Intelligence Assistant","Performance and Goals Assistant","Recruiting Assistant","Skills Assistant","Time Assistant","Workforce Upskilling Assistant"],"Autonomous Spend":["Buying Assistant","Procurement Contract Assistant","Invoicing Assistant","Receiving Assistant","Services Procurement Assistant","Requisition Assistant"],"Autonomous CX":[],"Autonomous SCM":[]},"source":"combined","gdhAccountSpoc":"Yasuko Sekiguchi","gdhTechSpoc":"Judy Xue"},"0002637127":{"byDomain":{"Autonomous HCM":["HR Service Assistant","HR System Assistant","Performance and Goals Assistant"],"Autonomous Finance":["Accounts Receivable Assistant","Financial Closing Assistant"],"Autonomous Spend":["Requisition Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Monika Keshwani","jouleStudioSt":"Complete","gdhDomainSpoc":"9th Nov"},"0050736873":{"byDomain":{"Autonomous Finance":["Financial Closing Assistant"],"Autonomous Supply Chain":["Supply Chain Planning Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Larry Lao","gdhTechSpoc":"Hengbing Liu","trackerComment":"18.11 - Scoping In Progress, Yet to discuss with customer about the Assistants in scope (Deepak KN) \n19.11 - Customer scenarios in Financial Closing Assistant & Planning Assistant to be discovered and aligned with customer.(Larry Lao)"},"0004900229":{"byDomain":{"Autonomous Spend":["Sourcing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Leonard Tan","gdhTechSpoc":"Hengbing Liu"},"0001098986":{"byDomain":{"Autonomous HCM":["Performance and Goals Assistant","Career and Talent Development Assistant"]},"source":"combined","gdhAccountSpoc":"Naoyuki Shimada","gdhTechSpoc":"Judy Xue","jouleStudioSt":"Complete","trackerComment":"18.11 Zain: Connected with Yasuko-san, she's already engaged with NEC and EAC so bandwidth will be an issues, she will check and confirm"},"0000206054":{"byDomain":{"Autonomous Finance":["Accounts Receivable Assistant","Billing Assistant","Financial Closing Assistant","Recurring Receivables Assistant","Sales Operations Assistant","Tax and Compliance Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Anil Kumar Karanam"},"0002086330":{"byDomain":{"Autonomous HCM":["HR System Assistant","Performance and Goals Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Amit Mathur"},"0001101941":{"byDomain":{"Autonomous Spend":["Receiving Assistant","Supplier Management Assistant","Procurement Contract Assistant"],"Autonomous HCM":["HR System Assistant","HR Service Assistant","Performance and Goals Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Venkat Lolla"},"0001161466":{"byDomain":{"Autonomous HCM":["HR Systems Assistant","HR Service Assistant","Performance and Goals Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Rajeev Kumar","jouleWorkSt":"In Progress","trackerComment":"18.11 Zain: Connected with Rajeev, requested update on excel. Discussion due today/tomorrow","gdhTechSpoc":"Diganta Mandal"},"0001210296":{"byDomain":{"Autonomous Finance":["Financial Closing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Arthur Hines","gdhTechSpoc":"Navin Shettigar","jouleReadinessSt":"In Progress","trackerComment":"2/12 - JRS is complete and have raised the AI Factory Request. \n26/11 - Customer is looking to migrate to SMJ, currently only Joule is in scope and no agents due to the customer being on S4 Hana 2023 FPS03 with no agents. Navin was on leave, but aims to have the JRS report ready by the end of CW48."},"0019380641":{"byDomain":{"Autonomous HCM":["Performance and Goals Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Venkatesh Pendharkar","gdhTechSpoc":"Prathamesh Mane","jouleWorkSt":"In Progress","trackerComment":"19.11_ Customer is on S4H 2023, so autonomous enterprise may not work. SMJ for Ariba, COncur & SF being positioned. EA is going to schedule call with customer in coming week to completed Phase 1.\n01.12 - JRS was done & identified couple of configuration changes in CIS. Customer is checking if these changes can be done without impact to other connected systems. Once customer confirms, SMJ activation will start"},"0021785711":{"byDomain":{"Autonomous HCM":["HR System Assistant","Performance and Goals Assistant"],"Autonomous Finance":["Accounts Payable Assistant","Billing Assistant","Financial Closing Assistant","Financial Consolidation Assistant"],"Autonomous Spend":["Procurement Contract Assistant","Purchasing Assistant","Receiving Assistant","Supplier Management Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Belinda Wlossak","trackerComment":"3/12 - Request raised for SMJ activation"},"0001229975":{"byDomain":{"Autonomous HCM":["HR Systems Assistant","Performance and Goals Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Arthur Hines","gdhTechSpoc":"Aniket Shah","jouleReadinessSt":"In Progress","trackerComment":"3/12 - Need help to identify GDH resources for some demonstrations on HCM Assistants.\n3/12 - Joule Work and Joule Studio activated in Dev Tenant, will conitnue to enable (currently SMJ only for SF).\n26/11 - Customer facing issue with activation of Joule Work, asked to wait due to Project Granite. HEP and PE process waiting on feedback from Shantanu Garg if manual mxp is a workaround.\n23/11 - PE customer is trying to have support to deliver/provision SMJ, some challenges raising the HEP in the system, using the JRS process after talking to Gangadhar."},"0050623409":{"byDomain":{"Autonomous HCM":["HCM — HR Service Assistant","HCM — HR System Assistant","Performance and Goals Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Walter Dong","gdhTechSpoc":"Roy Guan","trackerComment":"07.12 JRS completed. SMJ provisioning is in progress. Aim to be completed by end of tomorrow."},"0003227651":{"byDomain":{"Autonomous Spend":["Supplier Management Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Satish Chauhan","gdhTechSpoc":"Roy Choudhury, Sauvik"},"0001162655":{"byDomain":{"Autonomous Spend":["Invoicing Assistant","Procurement Contract Assistant","Purchasing Assistant","Receiving Assistant","Supplier Management Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Satish Chauhan","gdhTechSpoc":"Roy Choudhury, Sauvik"},"0001219986":{"byDomain":{"Autonomous HCM":["HR System Assistant","HR Service Assistant","HR Operations Assistant","Performance and Goals Assistant","Payroll Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Venkat Lolla"},"0003180466":{"byDomain":{"Autonomous Finance":["Accounts Payable Assistant"],"Autonomous Spend":["Purchasing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Kim, David Hyoki","gdhTechSpoc":"Kwon, Soon Woong","jouleStudioSt":"Complete","jouleDesktopSt":"Need to be activated firstly.","trackerComment":"17.11 outreach email sent to validate status\nWill firstly need to activate JWD."},"0003618643":{"byDomain":{"Autonomous HCM":[]},"source":"ghd_tracker","gdhAccountSpoc":"Jing Xie","gdhTechSpoc":"Judy Xue"},"0038334967":{"byDomain":{"Autonomous Spend":["Invoicing Assistant","Receiving Assistant","Purchasing Assistant","Requisition Assistant"],"Autonomous HCM":["HR System Assistant","HR Service Assistant"],"Autonomous Finance":["Cash and Treasury Assistant","Consolidation Assistant","Financial Closing Assistant"],"Autonomous Supply Chain":["Asset Operations Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Shonali Kellogg","gdhTechSpoc":"Kanika Gupta","trackerComment":"reached out to Sarah on 27 Nov, no SME assigned"},"0001160685":{"byDomain":{"Autonomous HCM":["Performance and Goals Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Peter Peng","gdhTechSpoc":"Guo, Steven","trackerComment":"25.11 - JRS expert was confirmed, will schedule meeting with customer\n02.12 - Requested a Chinese-speaking JRS expert"},"0004719094":{"byDomain":{"Autonomous CX":["Case Management Assistant"],"Autonomous Spend":["Supplier Management Assistant"],"Autonomous HCM":[],"Autonomous Finance":[],"Autonomous SCM":[]},"source":"combined","gdhAccountSpoc":"Neal Tarditi"},"0001129843":{"byDomain":{"Autonomous Finance":["Finance Assistants"]},"source":"ghd_tracker","gdhAccountSpoc":"Balakrishnan, Kishore","gdhTechSpoc":"Parinith BK","jouleReadinessSt":"Request Raised"},"0005137940":{"byDomain":{"Autonomous HCM":["HR System Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Sunhaji, Muhammad Ustman","gdhTechSpoc":"Deshpande, Arpita","trackerComment":"03.12.2026: Follow up with EA for JRS session","jouleReadinessSt":"Open"},"0000032429":{"byDomain":{"Autonomous HCM":["HR System Assistant","Performance and Goals Assistant"],"Autonomous CX":["Case Management Assistant"],"Autonomous Supply Chain":["Asset Operation Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Wei Hong Ting","gdhTechSpoc":"Dhimant Ranipa","jouleReadinessSt":"In Progress","trackerComment":"17.11 email outreach to confirm status sent. \n19.11 One-pager updated\n2.12 The customer has not yet responded regarding the JRS session. In the meantime, we have kicked start discussions with the functional SMEs on the AI Assistant to explore the next steps and determine how to proceed."},"0001095500":{"byDomain":{"Autonomous Finance":["Accounts Payable Assistant","Accounts Receivable Assistant","Financial Closing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Eugene Phang","gdhTechSpoc":"Raised JRS request for IAM expert","jouleReadinessSt":"In Progress","trackerComment":"08.12 JRS Session delayed to 2026 Dec 16.\n01.12 JRS session for SMJ pre-requisite check with customer on 2026 Dec 08.\n01.12 Finance (Closing) AI discovery workshop with customer on 2026 Dec 17.\n30.11 Internal alignment call with Ho, Bee Yeow.\n26.11 Submitted AIDW. \n26.11 Call for JRS planned for 2026 Dec 08 with customer.\n24.11 Raised request for JRS for SMJ. \n23.11 Customer is responding slowly and is planned. \n19.11 Customer having CMJ in non-prd S/4hana and doing testing now (formation of workzone, s4, joule, ias) in AP10 Aus. Customer having s/4hana 2025 FPS00."},"0001170417":{"byDomain":{"Autonomous HCM":["HR Service Assistant","HR System Assistant"],"Autonomous Finance":["Accounts Payable Assistant","Accounts Receivable Assistant","Financial Closing Assistant","Sales Operations Assistant"],"Autonomous Supply Chain":["Asset Operations Assistant"],"Autonomous Spend":["Receiving Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Modak Gupta","gdhTechSpoc":"Sonali Pradhan","jouleReadinessSt":"In Progress","trackerComment":"02/12 - Customer asked to reschedule JRS Call to 4/Dec/2026"},"0001155529":{"byDomain":{"Autonomous HCM":["HR System Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Larry Lao","gdhTechSpoc":"Lian Xiao"},"0010299995":{"byDomain":{"Autonomous HCM":["Performance and Goals Assistant","HR Systems Assistant","HR Service Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Rono, Khel","gdhTechSpoc":"Gangadhar Vegi","jouleReadinessSt":"Completed","trackerComment":"23.11 - All 3 agents are being activated but BTP is down as of 23.11. Email sent to account owner Thang Tran. Khoa (HR CSM) is working with the account owner to update CVT, so status can be properly reflected."},"0050137884":{"byDomain":{"Autonomous Finance":["Finance Assistants","Sales Operations Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Shunsuke Kuroda","jouleWorkSt":"Demo scheduled 8th Dec","trackerComment":"JRS and Activation by Sonali: sonali.pradhan@sap.com, JW and JS by Singh, Jyoti"},"0001143356":{"byDomain":{"Autonomous Spend":["Requisition Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Lester Pascual","jouleReadinessSt":"In Progress","trackerComment":"02.12 Lester: JRS Service meeting is planned and EA requested meeting with the customer"},"0003248859":{"byDomain":{"Autonomous Finance":["Financial Closing Assistant","Sales Operations Assistant"],"Autonomous Supply Chain":["Planning Assistant"],"Autonomous Spend":["Supplier Management Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Modak Gupta","trackerComment":"02/12 - GDH SPOC Call Planned with EA for 3/Dec/2026"},"0003255937":{"byDomain":{"Autonomous Spend":["Procurement Contract Assistant","Supplier Management Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Nikhil Mittal","jouleReadinessSt":"In Progress","trackerComment":"Customer is on a lower S/4HANA FPS which lacks S/4HANA Integration that is needed for Joule based Assistant delivery. Joule Work Activated, JWD activation in progress","gdhTechSpoc":"Prakash SV","jouleWorkSt":"Provisioned","jouleStudioSt":"Provisioned"},"0000161430":{"byDomain":{"Autonomous HCM":["HR Service Assistant","HR System Assistant","Performance and Goals Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Michael Thoman","gdhTechSpoc":"Iftikhar Ahmed","trackerComment":"Discussions around IAM Architecture/JRS for SMJ scheduled with customer  09/12.   Note : Hybrid AI Consideration for S/4HANA On premise"},"0050169075":{"byDomain":{"Autonomous Finance":["Financial Closing Assistant","Billing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Guangnan Peng","gdhTechSpoc":"Roy Guan","trackerComment":"2026-12-1: PetroChina activated SMJ Billing Assistant by 2026-11-23 in Testing Environment."},"0001244061":{"byDomain":{"Autonomous Supply Chain":["Asset Operations Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Sarah Mingon","gdhTechSpoc":"David Wu","jouleReadinessSt":"Complete","jouleReadinessDelivered":"46356"},"0001140636":{"byDomain":{"Autonomous HCM":["HR System Assistant","Learning Assistant","Onboarding Assistant","Performance and Goals Assistant"],"Autonomous Finance":["Accounts Payable Assistant","Accounts Receivable Assistant","Financial Closing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Shashikant Sanglad","trackerComment":"In Scope","gdhTechSpoc":"To Be Assigned","jouleReadinessSt":"Not requested"},"0003417156":{"byDomain":{"Autonomous Supply Chain":["Planning Assistant"],"Autonomous HCM":[]},"source":"combined","gdhAccountSpoc":"Abhishek Verma","gdhTechSpoc":"Arun Jadhav"},"0000212749":{"byDomain":{"Autonomous HCM":["Performance and Goals Assistant"],"Autonomous Finance":["Financial Closing Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Shashikant Sanglad","gdhTechSpoc":"To be Assigned","jouleReadinessSt":"JRS request triggered by EA","trackerComment":"Customer is on S/4HANA PCE 2023 FP03; SAP Success factors, has PE/ASP; JRS request to be raised.\n#08-12-27 - JRS request triggered by EA, waiting for Technical SME to be assigned. Customer CIO is very keen to become a referance customer."},"0003305042":{"byDomain":{"Autonomous HCM":[]},"source":"ghd_tracker","gdhAccountSpoc":"Monika Keshwani"},"0050005208":{"byDomain":{"Autonomous Finance":["Financial Closing Assistant","Accounts Receivable Assistant","Accounts Payable Assistant"]},"source":"ghd_tracker","gdhAccountSpoc":"Rick Tan"},"0001150718":{"customer":"Mitsui O.S.K. Lines, Ltd.","byDomain":{"Autonomous HCM":[],"Autonomous Finance":[]},"source":"api_nominations"},"0029369417":{"customer":"NESIC","byDomain":{"Autonomous HCM":[],"Autonomous Finance":[],"Autonomous Spend":[]},"source":"api_nominations"},"0003650175":{"customer":"NYK Business Systems Co., Ltd.","byDomain":{"Autonomous Finance":["Financial Closing Assistant","Accounts Receivable Assistant","Cash and Treasury Assistant"]},"source":"api_nominations"},"0001206786":{"customer":"Hitachi High-Tech Corporation","byDomain":{"Autonomous HCM":[],"Autonomous Finance":[],"Autonomous Spend":[],"Autonomous SCM":[],"Autonomous CX":[]},"source":"api_nominations"},"0001160926":{"customer":"SK Inc","byDomain":{"Autonomous HCM":["Career and Talent Development Assistant","HR System Assistant","Learning Assistant","Onboarding Assistant","Payroll Assistant","People Intelligence Assistant","Performance and Goals Assistant","Recruiting Assistant","Time Assistant","Workforce Upskilling Assistant","Compensation Assistant","Core HR Assistant","External Workforce Assistant","HR Knowledge Assistant","HR Service Assistant","Skills Assistant"]},"source":"api_nominations"},"0008260195":{"customer":"Fortescue Ltd","byDomain":{"Autonomous HCM":[],"Autonomous Finance":[],"Autonomous SCM":[],"Autonomous Spend":[],"Autonomous CX":[]},"source":"api_nominations"},"0001109501":{"customer":"BHP GROUP OPERATIONS PTY LTD","byDomain":{"Autonomous SCM":["Asset and Service Assistant","Business Network Assistant","Logistics Assistant","Manufacturing Assistant","Planning Assistant","Product Design Assistant"]},"source":"api_nominations"},"0004612524":{"customer":"AGL Corporate Services","byDomain":{"Autonomous Spend":["Procurement Contract Assistant","Sourcing Assistant","Buying Assistant","Requisition Assistant","Services Procurement Assistant","Supplier Management Assistant"]},"source":"api_nominations"},"0003156676":{"customer":"FMG (Fortescue Metals)","byDomain":{"Autonomous HCM":[],"Autonomous Finance":[],"Autonomous SCM":[],"Autonomous Spend":["Buying Assistant"]},"source":"api_nominations"},"0022803455":{"customer":"Wipro Enterprises","byDomain":{"Autonomous Finance":["Accounts Payable Assistant","Financial Planning Assistant","Financial Consolidation Assistant"],"Autonomous SCM":["Planning Assistant","Logistics Assistant"],"Autonomous Spend":["Buying Assistant","Procurement Contract Assistant","Requisition Assistant","Sourcing Assistant"]},"source":"api_nominations"},"0000167171":{"customer":"Wipro Limited","byDomain":{"Autonomous CX":["Order Management Assistant"],"Autonomous SCM":["Asset and Service Assistant"],"Autonomous Spend":["Category Management Assistant"],"Autonomous HCM":["Career and Talent Development Assistant","Compensation Assistant","Core HR Assistant","External Workforce Assistant","HR Knowledge Assistant","HR Service Assistant","HR System Assistant","Learning Assistant","Onboarding Assistant","Payroll Assistant","People Intelligence Assistant","Performance and Goals Assistant","Recruiting Assistant","Skills Assistant","Time Assistant","Workforce Upskilling Assistant"]},"source":"api_nominations"},"0050448852":{"customer":"LTIMINDTREE LIMITED","byDomain":{"Autonomous SCM":[]},"source":"api_nominations"},"0003374108":{"customer":"Pidilite Industries Ltd","byDomain":{"Autonomous Spend":[],"Autonomous CX":[],"Autonomous Finance":[]},"source":"api_nominations"},"0010227723":{"customer":"Synapxe","byDomain":{"Autonomous Spend":["Procurement Contract Assistant","Sourcing Assistant"]},"source":"api_nominations"},"0001237326":{"customer":"Singapore Aero Engine Services Private Limited","byDomain":{"Autonomous HCM":[]},"source":"api_nominations"},"0001135801":{"customer":"Jollibee Foods Corporation","byDomain":{"Autonomous Spend":["Buying Assistant","Category Management Assistant","Procurement Contract Assistant","Expense Management Assistant","Invoicing Assistant","Receiving Assistant","Requisition Assistant","Services Procurement Assistant","Sourcing Assistant","Supplier Management Assistant","Travel Assistant"],"Autonomous Finance":["Accounts Payable Assistant","Accounts Receivable Assistant","Billing Assistant","Cash and Treasury Assistant","Financial Consolidation Assistant","Recurring Receivable Assistant","Expense Management Assistant","Financial Closing Assistant","Financial Planning Assistant","Governance Assistant","Sales Operations Assistant","Tax and Compliance Assistant"],"Autonomous HCM":["Career and Talent Development Assistant","Compensation Assistant","Core HR Assistant","External Workforce Assistant","HR Knowledge Assistant","HR Service Assistant","HR System Assistant","Learning Assistant","Onboarding Assistant","Payroll Assistant","People Intelligence Assistant","Performance and Goals Assistant","Recruiting Assistant","Skills Assistant","Time Assistant","Workforce Upskilling Assistant"]},"source":"api_nominations"},"0006528097":{"customer":"Accountant's General Department","byDomain":{"Autonomous Finance":["Billing Assistant","Governance Assistant","Accounts Payable Assistant","Expense Management Assistant","Financial Closing Assistant","Financial Planning Assistant","Sales Operations Assistant","Tax and Compliance Assistant","Accounts Receivable Assistant","Financial Consolidation Assistant","Recurring Receivable Assistant","Cash and Treasury Assistant"]},"source":"api_nominations"},"0005010927":{"customer":"Asian Infrastructure Investment Bank","byDomain":{"Autonomous Spend":["Travel Assistant","Procurement Contract Assistant","Expense Management Assistant"],"Autonomous Finance":["Accounts Payable Assistant","Accounts Receivable Assistant","Cash and Treasury Assistant","Financial Closing Assistant"],"Autonomous HCM":["Performance and Goals Assistant","Core HR Assistant","HR Knowledge Assistant","Onboarding Assistant","Payroll Assistant"]},"source":"api_nominations"}}/*NOMINATIONS_END*/;
 function getNominations(crmId){return NOMINATIONS_DATA[crmId]||null;}
 
-let MARKED_ACCOUNTS=new Set(/*MARKS_START*/["0003390002","0001206658","0000212749","0001246058","0001111210","0001234020","0001155529","0001247377","0001099427","0050137884","0005045368","0019380641","0003374108","0004719094","0001229975","0001142864","0001210296","0001086748","0011932698","0005137940","0001250893","0001098986","0050623409","0001396304","0001237326","0001161466","0007083950","0050045368"]/*MARKS_END*/);
+let MARKED_ACCOUNTS=new Set(/*MARKS_START*/["0003390002","0001206658","0000212749","0001246058","0001111210","0001234020","0001155529","0001247377","0001099427","0050137884","0005045368","0019380641","0003374108","0004719094","0001229975","0001142864","0001210296","0001086748","0011932698","0005137940","0001250893","0001098986","0050623409","0001396304","0001237326","0001161466","0007083950"]/*MARKS_END*/);
 (()=>{try{const ls=JSON.parse(localStorage.getItem('ga_marks')||'[]');ls.forEach(id=>MARKED_ACCOUNTS.add(id));}catch(e){}})();
 
 // ── ACCOUNT COMMENTS ──────────────────────────────────────────────────
@@ -10756,14 +11835,14 @@ function renderDrillRows(){
       <td style="font-size:9px;color:${r.smj==='Eligible for Migration'?'#0DAD5B':r.smj==='Warning'?'#E87E04':'#aaa'}">${r.smj||'—'}</td>
       <td>${r.cw}</td>
       <td><span class="sd ${r.status==='Active'?'sd-a':'sd-d'}"></span>${r.status}</td>
-      <td><a class="playbook-link" href="${pbUrl}" target="_blank" onclick="event.stopPropagation()">See Playbook &#x2197;</a></td>
       <td style="font-size:10px;color:${r.domain?'#1B90FF':'#ccc'};font-weight:${r.domain?'600':'400'}">${r.domain||'\u2014'}</td>
       <td style="font-size:10px">${r.gdhSpoc||'\u2014'}</td>
       <td style="font-size:10px">${r.gdhTechSpoc||'\u2014'}</td>
-      <td style="font-size:10px" onclick="event.stopPropagation()">${(()=>{const nom=getNominations(r.crmId);const bd=nom&&nom.byDomain?nom.byDomain:null;if(bd){const flat=[];Object.entries(bd).forEach(([d,as])=>{if(!as||!as.length)flat.push('(none) \u2014 '+d);else as.forEach(a=>flat.push(a+' \u2014 '+d));});return flat.map(x=>`<div style="font-size:9.5px;margin-bottom:1px">${x}</div>`).join('');}return r.assistantsInScope||'\u2014';})()}</td>
+      <td style="font-size:10px" onclick="event.stopPropagation()">${(()=>{const nom=getNominations(r.crmId);const bd=nom&&nom.byDomain?nom.byDomain:null;const sd=d=>d.replace(/^Autonomous\s*/i,'').trim()||d;if(bd){const flat=[];Object.entries(bd).filter(([d])=>d&&!d.includes('#')).forEach(([d,as])=>{if(!as||!as.length)return;as.forEach(a=>flat.push({a:a.replace(/\band\b/g,'&'),s:sd(d)}));});if(flat.length)return flat.map(x=>'<div style="font-size:9.5px;margin-bottom:2px"><span style="color:#0070F2">&#x2022;</span> '+x.a+' <span style="color:var(--gm)">&#x2014;&#x2014;</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">['+x.s+']</span></div>').join('');}if(r.assistantsInScope&&r.domain&&!r.domain.includes('#'))return '<div style="font-size:9.5px"><span style="color:#0070F2">&#x2022;</span> '+r.assistantsInScope+' <span style="color:var(--gm)">&#x2014;&#x2014;</span> <span style="display:inline-block;background:#EBF5FF;border:1px solid #C9E5FF;border-radius:3px;padding:0 5px;font-size:9px;color:#0070F2">['+sd(r.domain)+']</span></div>';return r.assistantsInScope||'\u2014';})()}</td>
       <td style="font-size:9.5px">${[{l:'Work',v:r.jouleWorkSt},{l:'Studio',v:r.jouleStudioSt},{l:'Desktop',v:r.jouleDesktopSt},{l:'Readiness',v:r.jouleReadinessSt}].filter(x=>x.v).map(x=>`<div><span style="color:${x.v.toLowerCase().includes('complet')?'#0DAD5B':x.v.toLowerCase().includes('progress')?'#E87E04':'#1B90FF'}">&#9679;</span> ${x.l}: <em style="color:var(--gd)">${x.v}</em></div>`).join('')||'\u2014'}</td>
       <td style="min-width:200px" onclick="event.stopPropagation()">${r.trackerComment?`<div style="background:#FFF8F0;border-left:2px solid #E87E04;padding:4px 6px;border-radius:3px;font-size:9.5px;white-space:pre-wrap;max-height:80px;overflow-y:auto">${r.trackerComment.replace(/</g,'&lt;')}</div>`:'<span style="color:#ccc;font-size:10px">No GDH note</span>'}</td>
       <td style="min-width:160px" onclick="event.stopPropagation()">${getComment(r.crmId)?`<div style="background:#EBF5FF;border-left:2px solid #1B90FF;padding:4px 6px;border-radius:3px;font-size:9.5px;white-space:pre-wrap;max-height:80px;overflow-y:auto">${getComment(r.crmId)}</div>`:''}<button onclick="openCommentEdit('${r.crmId}',this)" style="margin-top:3px;border:1px dashed #1B90FF;background:none;color:#1B90FF;cursor:pointer;border-radius:4px;padding:2px 8px;font-size:10px">${getComment(r.crmId)?'Edit':'+ Note'}</button></td>
+      <td onclick="event.stopPropagation()"><a class="playbook-link" href="${pbUrl}" target="_blank">Playbook &#x2197;</a></td>
     </tr>`;
   }).join('');
 }
