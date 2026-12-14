@@ -1,0 +1,39 @@
+name: Daily GDH Data Refresh
+
+on:
+  schedule:
+    - cron: '0 1 * * *'    # Every day 01:00 UTC = 9am SGT (UTC+8)
+  workflow_dispatch:         # Also allows manual trigger from GitHub UI
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install openpyxl requests msal
+
+      - name: Refresh GDH data and update dashboard
+        env:
+          AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
+          AZURE_CLIENT_SECRET: ${{ secrets.AZURE_CLIENT_SECRET }}
+          AZURE_TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
+        run: python .github/scripts/refresh_ghd.py
+
+      - name: Commit if changed
+        run: |
+          git config user.email "ga-refresh-bot@sap.com"
+          git config user.name "GA Refresh Bot"
+          git add index.html
+          git diff --staged --quiet || git commit -m "chore: auto-refresh GDH data $(date +%Y-%m-%d)"
+          git push
